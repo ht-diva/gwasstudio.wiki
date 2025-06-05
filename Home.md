@@ -1,1 +1,3 @@
-Welcome to the gwasstudio wiki!
+Welcome to the GWASStudio wiki!
+
+
